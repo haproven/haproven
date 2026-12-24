@@ -2,11 +2,7 @@
 <div align="center">
 
 # HAPROVEN
-
-### Technology • Innovation • Open Source • Community
-
 **Hackathons • Projects • Events • Technology**
-
 ### Where Ideas Get Proven.
 
 Building a community-powered technology ecosystem for developers, students, creators, innovators, and future changemakers.
